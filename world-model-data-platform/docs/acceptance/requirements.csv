@@ -1,0 +1,12 @@
+requirement_id,source_section,summary,module,phase,verification_type,owner,status,test_ref,evidence_ref,notes
+PLT-001,3.3,身份权限、配置与审计,backend,phase_to_confirm,functional,,unassessed,,,初始索引；需负责人补齐细项、目标值与测量条件
+GEN-001,3.4 / 3.7.1,单视角与多视角视频生成,engines/generation,initial/final,functional_and_quality,,unassessed,,,初始索引；需负责人补齐细项、目标值与测量条件
+GEN-002,3.7.1,点云生成与多模态对齐,engines/generation,initial/final,geometry,,unassessed,,,初始索引；需负责人补齐细项、目标值与测量条件
+AUG-001,3.5 / 3.7.2,雨雪雾与昼夜泛化,engines/augmentation,initial/final,structure_and_quality,,unassessed,,,初始索引；需负责人补齐细项、目标值与测量条件
+SCN-001,3.5,可视化场景编辑与轨迹控制,apps/console,final,functional,,unassessed,,,初始索引；需负责人补齐细项、目标值与测量条件
+DATA-001,3.6,数据接入、版本、检索和导出,datasets / backend,final,functional,,unassessed,,,初始索引；需负责人补齐细项、目标值与测量条件
+RUN-001,3.7.3,国产硬件适配与分布式推理,engines/runtime,final,compatibility_and_performance,,unassessed,,,初始索引；需负责人补齐细项、目标值与测量条件
+TASK-001,3.4.1 / 3.8.2 / 5.1.2,任务调度与并发口径确认,scheduler,initial/final,capacity_definition_required,,unassessed,,,初始索引；需负责人补齐细项、目标值与测量条件
+QUAL-001,3.8.1 / 5.1.2,视频质量与时长的分阶段口径,evaluation,initial/final,measurement_definition_required,,unassessed,,,初始索引；需负责人补齐细项、目标值与测量条件
+OPS-001,3.8.3 / 4.1 / 5.1,部署、可靠性与恢复,deploy / tests,final,stability,,unassessed,,,初始索引；需负责人补齐细项、目标值与测量条件
+DEL-001,4.1 / 5.1,源码、模型、镜像、文档与培训移交,docs / releases,final,delivery_integrity,,unassessed,,,初始索引；需负责人补齐细项、目标值与测量条件
