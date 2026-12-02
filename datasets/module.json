@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "id": "datasets",
+  "name": "数据工程",
+  "status": "awaiting_import",
+  "owner": null,
+  "entrypoint": null,
+  "runtime": null,
+  "model_ids": [],
+  "verification": []
+}

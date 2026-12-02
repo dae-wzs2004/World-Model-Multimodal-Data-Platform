@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "model_id": "example-model",
+  "version": "0.0.0-draft",
+  "status": "draft",
+  "owner": null,
+  "description": "待成员替换的模型资产登记示例，非真实模型",
+  "source": {
+    "repository": null,
+    "revision": null,
+    "license": null,
+    "base_model": null
+  },
+  "code_revision": null,
+  "config_path": null,
+  "runtime": {
+    "environment_file": null,
+    "hardware": null,
+    "min_memory_gib": null
+  },
+  "files": [],
+  "evaluation_reports": [],
+  "known_limitations": [
+    "尚未登记或上传实际权重"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "id": "training",
+  "name": "训练与微调",
+  "status": "awaiting_import",
+  "owner": null,
+  "entrypoint": null,
+  "runtime": null,
+  "model_ids": [],
+  "verification": []
+}

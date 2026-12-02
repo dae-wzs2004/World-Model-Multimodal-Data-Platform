@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "id": "runtime",
+  "name": "推理运行时",
+  "status": "awaiting_import",
+  "owner": null,
+  "entrypoint": null,
+  "runtime": null,
+  "model_ids": [],
+  "verification": []
+}
