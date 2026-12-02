@@ -1,0 +1,10 @@
+# Example only. Rename to CODEOWNERS after assigning real GitHub users/teams.
+# /apps/console/ @actual-frontend-owner
+# /backend/ @actual-backend-owner
+# /scheduler/ @actual-scheduler-owner
+# /engines/generation/ @actual-generation-owner
+# /engines/augmentation/ @actual-augmentation-owner
+# /engines/runtime/ @actual-runtime-owner
+# /models/ @actual-model-owner
+# /deploy/ @actual-deployment-owner
+# /contracts/ @actual-integration-owner
