@@ -2,10 +2,19 @@
   "schema_version": "1.0",
   "id": "evaluation",
   "name": "质量与效果评估",
-  "status": "awaiting_import",
-  "owner": null,
+  "status": "importing",
+  "owner": "Ashter-coder",
   "entrypoint": null,
-  "runtime": null,
+  "runtime": "cpu",
   "model_ids": [],
-  "verification": []
+  "verification": [
+    {
+      "name": "china_val_61f30_baselines",
+      "report": "evaluation/reports/china_val_61f30_baselines.json",
+      "dataset": "china_val",
+      "n": 64,
+      "source": "https://icnt0luxz0br.feishu.cn/wiki/JmGawXYoGihDuykHGxMcPvkpngg",
+      "note": "记录三条基线的 FID/FVD 实测。计算脚本仍在服务器，本模块尚未提供可安装入口，也未设定达标阈值。"
+    }
+  ]
 }
