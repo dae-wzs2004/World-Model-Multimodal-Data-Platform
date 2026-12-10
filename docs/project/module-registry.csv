@@ -8,6 +8,6 @@ runtime,engines/runtime,,awaiting_import,,,待成员认领与接入
 pipelines,pipelines,,awaiting_import,,,待成员认领与接入
 datasets,datasets,,awaiting_import,,,待成员认领与接入
 training,training,,awaiting_import,,,待成员认领与接入
-evaluation,evaluation,,awaiting_import,,,待成员认领与接入
+evaluation,evaluation,Ashter-coder,importing,evaluation/HANDOVER.md,evaluation/reports/china_val_61f30_baselines.json,"china_val 64条六视角 FID/FVD 实测。评估脚本仍在服务器，未入库，未设达标阈值。"
 deploy,deploy,,awaiting_import,,,待成员认领与接入
 tests,tests,,awaiting_import,,,待成员认领与接入

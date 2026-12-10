@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "dataset": "china_val",
+  "n": 64,
+  "views": 6,
+  "aggregation": "six_camera_mean",
+  "resolution": "720p",
+  "clip": "61 frames at 30 fps",
+  "lower_is_better": true,
+  "source_document": "https://icnt0luxz0br.feishu.cn/wiki/JmGawXYoGihDuykHGxMcPvkpngg",
+  "recorded_at": "2026-12-10",
+  "pass_threshold": null,
+  "status": "measured_not_accepted",
+  "fid": {
+    "extractor": "torchmetrics FrechetInceptionDistance feature=2048 normalize=True",
+    "device": "cpu",
+    "ddof": 1,
+    "prediction_indices": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60],
+    "reference_by_baseline": {
+      "undistort_ft900": "rgb_10fps_720p, all 21 real frames",
+      "equal_weight_ft1200": "rgb_30fps_rife_pre720p, same indices 0,3,...,60",
+      "weak_supervision_ft800": "rgb_30fps_rife_pre720p, same indices 0,3,...,60"
+    }
+  },
+  "fvd": {
+    "extractor": "cdfvd i3d, checkpoint i3d_pretrained_400.pt",
+    "device": "cpu",
+    "ddof": 0,
+    "t2v": "FVD16_ds21: prediction indices 0,3,...,45 versus rgb@10 first 16 frames",
+    "i2v": "FVD16_ds21_skip1: prediction indices 3,6,...,48 versus rgb@10 frames 2-17 (indices 1..16)"
+  },
+  "baselines": [
+    {
+      "id": "undistort_ft900",
+      "name": "去畸变后微调 900 步",
+      "checkpoint": "EMA iter_000000900",
+      "steps": 900,
+      "t2v_fid": 57.71,
+      "i2v_fid": 19.36,
+      "t2v_fvd16": 686.35,
+      "i2v_fvd16_skip1": 240.78
+    },
+    {
+      "id": "equal_weight_ft1200",
+      "name": "等权插帧微调 1200 步",
+      "checkpoint": "equal-weight EMA step 1200",
+      "steps": 1200,
+      "t2v_fid": 65.89,
+      "i2v_fid": 16.51,
+      "t2v_fvd16": 683.93,
+      "i2v_fvd16_skip1": 313.18
+    },
+    {
+      "id": "weak_supervision_ft800",
+      "name": "弱监督微调 800 步",
+      "checkpoint": "fast_d recovery EMA iter 800",
+      "steps": 800,
+      "t2v_fid": 66.54,
+      "i2v_fid": 17.19,
+      "t2v_fvd16": 799.26,
+      "i2v_fvd16_skip1": 299.32
+    }
+  ],
+  "per_camera_fid": {
+    "undistort_ft900": {
+      "t2v": {"front": 44.61, "front_left": 65.36, "front_right": 42.86, "back": 48.01, "back_left": 75.72, "back_right": 69.69},
+      "i2v": {"front": 16.83, "front_left": 16.26, "front_right": 17.51, "back": 13.71, "back_left": 23.66, "back_right": 28.15}
+    },
+    "equal_weight_ft1200": {
+      "t2v": {"front": 76.02, "front_left": 58.93, "front_right": 47.41, "back": 47.52, "back_left": 90.53, "back_right": 74.89},
+      "i2v": {"front": 12.24, "front_left": 12.42, "front_right": 15.33, "back": 11.03, "back_left": 24.15, "back_right": 23.86}
+    },
+    "weak_supervision_ft800": {
+      "t2v": {"front": 73.33, "front_left": 70.23, "front_right": 49.97, "back": 39.56, "back_left": 90.32, "back_right": 75.85},
+      "i2v": {"front": 13.44, "front_left": 12.99, "front_right": 16.97, "back": 11.10, "back_left": 23.75, "back_right": 24.89}
+    }
+  }
+}
